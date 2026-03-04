@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prahos Architektūra: Kelionė per Laiką</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:wght@400;500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --soft-ivory: #fdfaf6;
+            --sunset-orange: #e67e22;
+            --deep-burgundy: #800020;
+        }
+        body {
+            font-family: 'Lora', serif;
+            background-color: var(--soft-ivory);
+            color: #333333;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1541849546-216549ae216d?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .section-padding {
+            padding: 100px 20px;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .accessible-text {
+            font-size: 1.2rem;
+            line-height: 1.9;
+        }
+        .arch-badge {
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--gold);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="hero-gradient h-screen flex items-center justify-center text-center text-white relative">
+        <div class="max-w-5xl px-6">
+            <div class="mb-4 inline-block arch-badge border border-[#d4af37]">Tūkstantmečio paveldas</div>
+            <h1 class="text-5xl md:text-8xl font-bold mb-6 leading-tight">Prahos Architektūros Šedevrai</h1>
+            <p class="text-xl md:text-3xl font-light mb-10 italic max-w-3xl mx-auto text-gray-100">
+                Nuo dangų skrodžiančių gotikos bokštų iki prabangių baroko fasadų – pajuskite akmenyje sustingusią istoriją.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="#discover" class="bg-[#d4af37] hover:bg-[#b8962d] text-white px-10 py-4 rounded-full text-lg font-semibold transition-all duration-300 shadow-xl inline-block">Tyrinėti architektūrą</a>
+                <a href="#highlights" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-full text-lg font-semibold transition-all duration-300 inline-block">Garsiausi perlai</a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-70">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </header>
+
+    <!-- Discover Prague Architecture -->
+    <section id="discover" class="section-padding max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-[#d4af37] font-semibold tracking-widest uppercase text-sm">Istorinis audinys</span>
+                <h2 class="text-4xl md:text-5xl text-[#800020] mt-2 mb-8">Architektūros Simfonija: Nuo Gotikos iki Secesijos</h2>
+                <div class="accessible-text space-y-6 text-gray-700">
+                    <p>Praha – tai miestas, kurį suformavo didžiausi Europos meistrai. Čia kiekviena plyta ir skulptūra pasakoja apie imperijų kilimą ir kultūros aukso amžius.</p>
+                    <div class="grid grid-cols-1 gap-4 mt-8">
+                        <div class="flex items-start gap-4">
+                            <span class="text-[#d4af37] text-2xl font-bold">01.</span>
+                            <p><strong>Magiška Gotika:</strong> Šv. Vito katedros kontraforsai ir Karolio tilto bokštai, siekiantys dangų.</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-[#d4af37] text-2xl font-bold">02.</span>
+                            <p><strong>Puošnusis Barokas:</strong> Išraiškingi fasadai, auksuotos detalės ir Malá Strana rajono prabanga.</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-[#d4af37] text-2xl font-bold">03.</span>
+                            <p><strong>Elegantiška Secesija:</strong> Alfonsas Mucha ir gėlių motyvais puošti Municipaliniai rūmai.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1599946347371-68eb71b16afc?q=80&w=1000&auto=format&fit=crop" alt="Baroque Detail" class="rounded-lg shadow-2xl z-10 relative hover-lift">
+                <div class="absolute -bottom-6 -left-6 w-64 h-64 bg-[#d4af37]/10 -z-0 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences for Everyone -->
+    <section class="bg-[#f2e9dc] section-padding">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl text-center text-[#800020] mb-16">Architektūriniai Potyriai Visiems</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                
+                <!-- Couples -->
+                <div class="glass-card p-8 rounded-2xl hover-lift">
+                    <div class="text-[#e67e22] mb-4 flex items-center gap-3">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path></svg>
+                        <span class="font-bold text-gray-800">Poroms</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Romantiškas pasivaikščiojimas</h3>
+                    <p class="text-gray-600 mb-4">Atraskite privatumą paslėptuose barokiniuose soduose ir stebėkite, kaip saulė leidžiasi už Prahos pilies silueto.</p>
+                    <ul class="text-sm space-y-2 text-gray-500 font-medium">
+                        <li>• Saulėlydis ant Karolio tilto</li>
+                        <li>• Vrtba sodo barokinė elegancija</li>
+                        <li>• Vakarinės šviesos Malá Strana gatvėse</li>
+                    </ul>
+                </div>
+
+                <!-- Families -->
+                <div class="glass-card p-8 rounded-2xl hover-lift border-t-4 border-[#d4af37]">
+                    <div class="text-[#e67e22] mb-4 flex items-center gap-3">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                        <span class="font-bold text-gray-800">Šeimoms</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Paslapčių pilna pilis</h3>
+                    <p class="text-gray-600 mb-4">Interaktyvios istorijos riterių salėse ir žaisminga architektūra, kuri priverčia vaikus pasijusti tarsi pasakoje.</p>
+                    <ul class="text-sm space-y-2 text-gray-500 font-medium">
+                        <li>• "Auksinė gatvelė" – mažieji nameliai</li>
+                        <li>• Astronominio laikrodžio paslaptys</li>
+                        <li>• Alchemikų dirbtuvės pilies rūsiuose</li>
+                    </ul>
+                </div>
+
+                <!-- Seniors -->
+                <div class="glass-card p-8 rounded-2xl hover-lift">
+                    <div class="text-[#e67e22] mb-4 flex items-center gap-3">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24"><path d="M21 5c-1.11 0-2 .9-2 2v12c0 1.1-.89 2-2 2H7c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2h3V3h4v2h3c1.1 0 2 .9 2 2v1h-4v2h4v1h-4v2h4v1h-4v2h4v1c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2V7c0-1.1.89-2 2-2h10V3H7c-2.21 0-4 1.79-4 4v12c0 2.21 1.79 4 4 4h10c2.21 0 4-1.79 4-4V7c0-1.1-.9-2-2-2z"/></svg>
+                        <span class="font-bold text-gray-800">Senjorams</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Kultūros paveldas</h3>
+                    <p class="text-gray-600 mb-4">Lėtas architektūros pažinimas, lankant didingas bažnyčias ir mėgaujantis klasika barokinėse erdvėse.</p>
+                    <ul class="text-sm space-y-2 text-gray-500 font-medium">
+                        <li>• Strahowo vienuolyno biblioteka</li>
+                        <li>• Klasikinės muzikos koncertai</li>
+                        <li>• Ekskursijos be stačių pakilimų</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Architectural Highlights -->
+    <section id="highlights" class="section-padding max-w-7xl mx-auto">
+        <h2 class="text-4xl text-center text-[#800020] mb-4">Architektūros Perlai</h2>
+        <p class="text-center text-gray-500 mb-16 max-w-2xl mx-auto">Šios vietos apibrėžia Prahos veidą ir yra privalomos kiekvienam architektūros mylėtojui.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <!-- Highlight 1 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1513807016779-d51c0c026263?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Renesansas & Gotika</span>
+                    <h3 class="text-3xl font-bold">Prahos Pilis</h3>
+                    <p class="text-sm opacity-80 mt-2">Daugiau nei 1000 metų istorijos viename komplekse.</p>
+                </div>
+            </div>
+
+            <!-- Highlight 2 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1563293110-3949f6990527?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Viduramžių Gotika</span>
+                    <h3 class="text-3xl font-bold">Karolio Tiltas</h3>
+                    <p class="text-sm opacity-80 mt-2">Akmens luitai, saugomi 30-ies šventųjų skulptūrų.</p>
+                </div>
+            </div>
+
+            <!-- Highlight 3 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1521235042493-c5bef8b4ae09?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Barokas & Renesansas</span>
+                    <h3 class="text-3xl font-bold">Senamiesčio Aikštė</h3>
+                    <p class="text-sm opacity-80 mt-2">Spalvingi fasadai ir astronomijos stebuklas.</p>
+                </div>
+            </div>
+
+            <!-- Highlight 4 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1559522106-96b6897e034a?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Liepsnojančioji Gotika</span>
+                    <h3 class="text-3xl font-bold">Šv. Vito Katedra</h3>
+                    <p class="text-sm opacity-80 mt-2">Didingi vitražai ir dangų remiantys bokštai.</p>
+                </div>
+            </div>
+
+            <!-- Highlight 5 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1549247796-5d8f09e9034b?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Dekonstruktyvizmas</span>
+                    <h3 class="text-3xl font-bold">Šokantis Namas</h3>
+                    <p class="text-sm opacity-80 mt-2">F. Gehry šedevras, įnešęs modernumo į klasikinį miestą.</p>
+                </div>
+            </div>
+
+            <!-- Highlight 6 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-xl bg-white">
+                <img src="https://images.unsplash.com/photo-1543160756-34747ed923c8?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <span class="arch-badge w-fit mb-2 bg-[#d4af37] text-white">Prabangusis Barokas</span>
+                    <h3 class="text-3xl font-bold">Malá Strana</h3>
+                    <p class="text-sm opacity-80 mt-2">Aristokratiškų rūmų ir ambasadų rajonas.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Prague is Unique -->
+    <section class="bg-white section-padding border-y border-gray-100 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-[#d4af37]/5 skew-x-12 transform origin-top"></div>
+        <div class="max-w-4xl mx-auto text-center px-6 relative z-10">
+            <h2 class="text-4xl text-[#800020] mb-8">Pasaulio Architektūros Sostinė</h2>
+            <p class="accessible-text text-gray-700 italic leading-relaxed">
+                Prahos unikalumas slypi jos vientisume. Skirtingai nei daugelis kitų Europos miestų, Praha išsaugojo savo autentišką viduramžių planą ir architektūros sluoksnius, kurie nebuvo sugriauti karų. Tai vieta, kur galite fiziškai pajusti istorijos tėkmę, eidami tomis pačiomis gatvėmis, kuriomis vaikščiojo Karolis IV ar Rudolfas II.
+            </p>
+            <div class="mt-12 flex justify-center gap-2">
+                <div class="w-2 h-2 rounded-full bg-[#d4af37]"></div>
+                <div class="w-2 h-2 rounded-full bg-[#d4af37] opacity-60"></div>
+                <div class="w-2 h-2 rounded-full bg-[#d4af37] opacity-30"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding bg-[#800020] text-white text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-bold mb-8">Jūsų Kelionė į Prahos Širdį</h2>
+            <p class="text-xl mb-10 opacity-90 font-light">Leiskitės į individualų architektūrinį nuotykį arba parsisiųskite paruoštą maršrutą.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <button onclick="showModal()" class="bg-[#d4af37] hover:bg:white hover:text-[#800020] text-white px-10 py-5 rounded-full font-bold transition-all shadow-2xl flex items-center justify-center gap-3">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Architektūros gidas (PDF)
+                </button>
+                <button onclick="showModal()" class="bg-transparent border-2 border-white hover:bg:white hover:text-[#800020] px-10 py-5 rounded-full font-bold transition-all">Individualus maršrutas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-[#fdfaf6] border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-[#800020] font-bold text-2xl font-serif tracking-tighter italic">Praha Architecture</div>
+            <div class="text-gray-400 text-sm">
+                &copy; 2024 Visi potyriai laukia Jūsų. Prahos Turizmo Gidas.
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-[#d4af37] hover:text-[#800020] transition-colors">Instagram</a>
+                <a href="#" class="text-[#d4af37] hover:text-[#800020] transition-colors">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple Modal Message Box -->
+    <div id="modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center z-50 p-4">
+        <div class="bg-white p-10 rounded-3xl max-w-md w-full text-center shadow-2xl border border-gray-100">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-[#800020]">Sveikiname!</h3>
+            <p class="text-gray-600 mb-8 leading-relaxed">Jūsų Prahos architektūros paketas ruošiamas. Informaciją išsiuntėme nurodytu el. pašto adresu.</p>
+            <button onclick="hideModal()" class="w-full bg-[#d4af37] text-white px-6 py-4 rounded-xl font-bold hover:bg-[#b8962d] transition-all">Puiku, ačiū!</button>
+        </div>
+    </div>
+
+    <script>
+        function showModal() {
+            document.getElementById('modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function hideModal() {
+            document.getElementById('modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>
